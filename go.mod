@@ -5,7 +5,7 @@ go 1.26.5
 require (
 	github.com/alexflint/go-arg v1.6.1
 	github.com/google/go-github/v93 v93.0.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 	golang.org/x/oauth2 v0.38.0
 )
 
