@@ -11,7 +11,7 @@ require (
 
 require (
 	github.com/alexflint/go-scalar v1.2.0 // indirect
-	github.com/cenkalti/backoff/v7 v7.0.3
+	github.com/cenkalti/backoff/v7 v7.1.0
 	github.com/google/go-querystring v1.2.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 )
